@@ -7,4 +7,8 @@ In addition, the following categories are introduced: user group, application sc
 
 ## Features
 * Support for multiple databases such as Sqlite(for testing), MySql, Postgres SQL and Microsoft SQL Server.
-* MVC based UI to easily manage users, roles, user claims, role claims, applications, scopes, user groups, application scopes for group, application scopes for user.
+* MVC based UI to easily manage users, roles, user claims, role claims, applications, scopes, authorization, tokens, user groups, application scopes for group, application scopes for user.
+* Host inside docker or standalone on windows/linux
+* Includes a console application to quickly populate the database with data.
+
+
