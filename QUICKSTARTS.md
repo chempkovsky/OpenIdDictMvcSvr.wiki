@@ -200,14 +200,6 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 
 24. Type Email=`s3@gmail.com` and Password=`Qwerty123$` and click login.
 
-<details>
-  <summary>Click to show the picture</summary>
-
-
-
-</details>
-
-
 25. On the next page click "Yes".
 
 <details>
