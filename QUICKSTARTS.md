@@ -58,8 +58,7 @@ mkdir OpenIdDictMvcSvr
 
 <details>
   <summary>Click to show the picture</summary>
+
 ![003CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/0537cf54-d879-4287-a211-ff47dade82a6)
-
-
 </details>
 
