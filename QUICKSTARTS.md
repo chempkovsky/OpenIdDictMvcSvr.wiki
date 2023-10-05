@@ -121,4 +121,5 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 12. Save the `appsettings.json`-file.
 
 #### Launch OpenIdDictDbMigrator-console application the second time
-13. Please repeat the `step 7`
+13. Please repeat the `step 7` to start OpenIdDictDbMigrator-console application
+14. Answer `y` until the end of the program. It will create a database file for SQLITE and populate the database with data that we will use later. Those, it will prepare the OpenIdDict server to start.
