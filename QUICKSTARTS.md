@@ -87,3 +87,38 @@ You will use `OpenIdDictDbMigrator`-console app to determine the path of your `T
 ![004CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/74e66a28-8169-402e-a70e-cf1e6102b3b2)
 
 </details>
+
+#### Modify appsettings.json of the `OpenIdDictDbMigrator`-project
+Let's assume the folder name you copied in step 8 looks like this:
+```
+C:\Users\yury.RUPBES\AppData\Local\Temp\
+```
+9. Add to the end of the line the file name you like. For instance `OpenIdDictMvcTestSvr.sqlite3`. At the beginning of the line type `Filename=`. So the resulting path will be as follows
+```
+Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
+```
+10. Open the `appsettings.json`-file of the OpenIdDictDbMigrator project in the visual studio editor.
+11. Update the `ConnectionStrings:DefaultConnection`-section to include the string you created in step 9. Set `UseMsSql` to `false`.  So the result will be as follows
+<details>
+  <summary>Click to show the code</summary>
+
+````json
+{
+  "UseMsSql": false,
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Filename=C:\\Users\\yury.RUPBES\\AppData\\Local\\Temp\\OpenIdDictMvcTestSvr.sqlite3",
+     ...
+  },
+  "Scopes": [
+   ...
+  ]
+  ...
+}
+
+```` 
+</details>
+12. Save the `appsettings.json`-file.
+
+#### Launch OpenIdDictDbMigrator-console application the second time
+13. Please repeat the `step 7`
