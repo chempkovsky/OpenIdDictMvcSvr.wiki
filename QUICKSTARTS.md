@@ -10,4 +10,8 @@ The quickstart provides step by step instructions for getting the solution ready
 5. [OrchardCore.OpenId](https://docs.orchardcore.net/fr/latest/docs/reference/modules/OpenId/)
 6. [ABP OpenIddict Module](https://docs.abp.io/en/abp/latest/Modules/OpenIddict)
 7. [OpenIddict UI](https://github.com/thomasduft/openiddict-ui#openiddict-ui)
+8. [IdentityServer4](https://identityserver4.readthedocs.io/en/latest/index.html)
+9. [Duende IdentityServer](https://docs.duendesoftware.com/identityserver/v6/overview/)
 
+#### Install Visual Studio 2022 Community Edition.
+Go to page [Community](https://visualstudio.microsoft.com/vs/community) and follow the instructions
