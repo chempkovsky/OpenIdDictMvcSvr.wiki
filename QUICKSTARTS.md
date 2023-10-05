@@ -189,11 +189,12 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 21. Please repeat the step 7 to start OidcWebApiIntrospectionResource-application. Do not stop it.
 22. Please repeat the step 7 to start OidcMvcClient-application. Do not stop it.
 
-#### Logint OidcMvcClient as s3@gmail.com
+#### Logint OidcMvcClient as s3@gmail.com/Qwerty123$
 23. Switch to the OidcMvcClient window and click login.
 <details>
   <summary>Click to show the picture</summary>
 
+![006CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/ed016204-59cb-464b-9590-6cb0dbec6a1b)
 
 </details>
 ```
