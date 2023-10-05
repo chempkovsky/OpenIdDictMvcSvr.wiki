@@ -124,3 +124,60 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 13. Please repeat the `step 7` to start OpenIdDictDbMigrator-console application
 14. Answer `y` until the end of the program. It will create a database file for SQLITE and populate the database with data that we will use later. Those, it will prepare the OpenIdDict server to start.
     - **Note:** All the data for Insert operation it takes from the `appsettings.json`-file.
+
+#### Modify appsettings.json of the OpenIdDictMvcSvr-project
+15. Open the `appsettings.json`-file of the OpenIdDictMvcSvr project in the visual studio editor.
+16. Update the `ConnectionStrings:DefaultConnection`-section to include the string you created in step 9. Set `UseMsSql` to `false`.  So the result will be as follows
+<details>
+  <summary>Click to show the code</summary>
+
+````json
+{
+  "UseMsSql": false,
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Filename=C:\\Users\\yury.RUPBES\\AppData\\Local\\Temp\\OpenIdDictMvcTestSvr.sqlite3",
+     ...
+  },
+  ...
+}
+
+```` 
+</details>
+
+17. Modify `Oidc`-section as follows
+
+<details>
+  <summary>Click to show the code</summary>
+
+
+````json
+{
+  "UseMsSql": false,
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Filename=C:\\Users\\yury.RUPBES\\AppData\\Local\\Temp\\OpenIdDictMvcTestSvr.sqlite3",
+     ...
+  },
+  ...
+  "Oidc": {
+    "UseReferenceTokens": {
+      "RefreshTokens": false,
+      "AccessTokens": false
+    },
+    "TokenEncryption": {
+      "DisableAccessTokenEncryption": true
+    },
+    "TokenLifetime": {
+      "AccessTokenLifetimeFromMinutes": 20,
+      "IdentityTokenLifetimeFromMinutes": 20,
+      "RefreshTokenLifetimeFromMinutes": 240
+    }
+  },
+  ...
+}
+
+```` 
+</details>
+
+18. Save the `appsettings.json`-file.
