@@ -63,3 +63,27 @@ mkdir OpenIdDictMvcSvr
 
 </details>
 
+#### Determining the path to your TEMP folder
+You will use `OpenIdDictDbMigrator`-console app to determine the path of your `TEMP`-folder
+
+7. In the solution explorer of the Visual studio
+    - Right click `OpenIdDictDbMigrator`-project and choose `Debug/Start new instance`-menu item
+    - `OpenIdDictDbMigrator`-console application will be launched
+<details>
+  <summary>Click to show the picture</summary>
+
+![005CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/16d12f9e-b8cf-4694-85fe-83dee93498a3)
+
+</details>
+
+8. `OpenIdDictDbMigrator` prints the path of your `TEMP`-folder
+    - Copy the folder
+    - Click `n`
+    - Close the program window
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![004CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/74e66a28-8169-402e-a70e-cf1e6102b3b2)
+
+</details>
