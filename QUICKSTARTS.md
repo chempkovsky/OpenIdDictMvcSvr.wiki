@@ -20,4 +20,5 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 1. Go to [Start page](https://github.com/chempkovsky/OpenIdDictMvcSvr)
 2. Click the "Code"-button
 3. Click the "Copy"-button
+
 ![001CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/472cf3af-6f57-41fa-9369-cca6621dc962)
