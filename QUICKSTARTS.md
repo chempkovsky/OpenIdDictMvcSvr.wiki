@@ -189,7 +189,7 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 21. Please repeat the step 7 to start OidcWebApiIntrospectionResource-application. Do not stop it.
 22. Please repeat the step 7 to start OidcMvcClient-application. Do not stop it.
 
-#### Logint OidcMvcClient as s3@gmail.com/Qwerty123$
+#### Login OidcMvcClient as `s3@gmail.com/Qwerty123$`
 23. Switch to the OidcMvcClient window and click login.
 <details>
   <summary>Click to show the picture</summary>
@@ -229,13 +229,13 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 
 27. Logout
 
-#### Logint OidcMvcClient as s1@gmail.com/Qwerty123$
+#### Login OidcMvcClient as `s1@gmail.com/Qwerty123$`
 Repeat steps 23 to 27 and make sure that clicking the `Make an external method call to Introspection Web Api` button returns `Unauthorized` result.
 ````
 Unauthorized:Unauthorized
 ````
 
-#### Logint OidcMvcClient as s2@gmail.com/Qwerty123$
+#### Login OidcMvcClient as `s2@gmail.com/Qwerty123$`
 Repeat steps 23 to 27 and make sure that clicking the `Make external WebApi method call` button returns `Unauthorized` result.
 ````
 Unauthorized:Unauthorized
