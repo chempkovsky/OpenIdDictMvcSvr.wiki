@@ -51,10 +51,10 @@ mkdir OpenIdDictMvcSvr
 
 </details>
 
-    - On the "Clone Repository"-dialog 
-      - paste from the clipboard (Step 3) into "Repository location"-input box
-      - type `c:\OpenIdDictMvcSvr` into "Path"-input box
-      - Click "Clone"-button
+6. On the "Clone Repository"-dialog 
+    - paste from the clipboard (Step 3) into "Repository location"-input box
+    - type `c:\OpenIdDictMvcSvr` into "Path"-input box
+    - Click "Clone"-button
 
 <details>
   <summary>Click to show the picture</summary>
