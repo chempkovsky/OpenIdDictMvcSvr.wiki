@@ -21,4 +21,9 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 2. Click the "Code"-button
 3. Click the "Copy"-button
 
+<details>
+  <summary>Click to show the picture</summary>
+
 ![001CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/472cf3af-6f57-41fa-9369-cca6621dc962)
+</details>
+4. Create an empty folder on your local disk
