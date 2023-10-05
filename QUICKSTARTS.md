@@ -240,3 +240,13 @@ Repeat steps 23 to 27 and make sure that clicking the `Make external WebApi meth
 ````
 Unauthorized:Unauthorized
 ````
+
+#### Access token, Id token and Refresh Token
+Login as `s2@gmail.com/Qwerty123$` and make sure that **Access token**, **Id token** and **Refresh Token** are large strings containing a period.
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/011CloneRepo.png)
+
+</details>
