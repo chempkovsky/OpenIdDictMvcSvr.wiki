@@ -210,4 +210,11 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 </details>
 
 26. Calling Web Api Services
+    - Click `Make external WebApi method call`-button and `Make external Introspection WebApi method call` and make sure the responces are the list of claims.
 
+<details>
+  <summary>Click to show the picture</summary>
+
+
+
+</details>
