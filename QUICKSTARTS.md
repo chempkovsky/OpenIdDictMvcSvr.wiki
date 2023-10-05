@@ -13,6 +13,7 @@ The quickstart provides step by step instructions for getting the solution ready
 8. [IdentityServer4](https://identityserver4.readthedocs.io/en/latest/index.html)
 9. [Duende IdentityServer](https://docs.duendesoftware.com/identityserver/v6/overview/)
 
+### Quickstart Steps
 #### Install Visual Studio 2022 Community Edition.
 Go to page [Community](https://visualstudio.microsoft.com/vs/community) and follow the instructions
 
@@ -181,3 +182,19 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 </details>
 
 18. Save the `appsettings.json`-file.
+
+#### Launche OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient
+19. Please repeat the step 7 to start OpenIdDictMvcSvr-application. Do not stop it.
+20. Please repeat the step 7 to start OidcWebApiResource-application. Do not stop it.
+21. Please repeat the step 7 to start OidcWebApiIntrospectionResource-application. Do not stop it.
+22. Please repeat the step 7 to start OidcMvcClient-application. Do not stop it.
+
+#### Logint OidcMvcClient as s3@gmail.com
+23. Switch to the OidcMvcClient window and click login.
+<details>
+  <summary>Click to show the picture</summary>
+
+
+</details>
+```
+```
