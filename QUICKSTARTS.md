@@ -1,2 +1,13 @@
 ### Overview
 The quickstart provides step by step instructions for getting the solution ready testing and code modification. This will help you feel comfortable with the projects and understand if you really need this code. From our point of view, this project is useful as an introduction to the OpenId Connect philosophy. We'll look at some of the security issues associated with Open Id Connect in a moment. In the meantime, let's prepare the projects for launch.
+
+### Reading
+1. [Architectural considerations for identity in a multitenant solution](https://learn.microsoft.com/en-us/aspnet/core/security/identity-management-solutions?view=aspnetcore-7.0). The most important note:
+> "Building your own IdP is complex, expensive, and difficult to build securely. Building your own identity provider is [an antipattern](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/identity#building-or-running-your-own-identity-system). We don't recommend it."
+2. [Identity management solutions for .NET web apps](https://learn.microsoft.com/en-us/aspnet/core/security/identity-management-solutions?view=aspnetcore-7.0)
+3. [OpenIddict](https://documentation.openiddict.com/index.html)
+4. [Pixel Identity](https://github.com/Nfactor26/pixel-identity#pixel-identity)
+5. [OrchardCore.OpenId](https://docs.orchardcore.net/fr/latest/docs/reference/modules/OpenId/)
+6. [ABP OpenIddict Module](https://docs.abp.io/en/abp/latest/Modules/OpenIddict)
+7. [OpenIddict UI](https://github.com/thomasduft/openiddict-ui#openiddict-ui)
+
