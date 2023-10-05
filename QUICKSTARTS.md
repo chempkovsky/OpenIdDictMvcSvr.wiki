@@ -1,0 +1,2 @@
+### Overview
+The quickstart provides step by step instructions for getting the solution ready testing and code modification. This will help you feel comfortable with the projects and understand if you really need this code. From our point of view, this project is useful as an introduction to the OpenId Connect philosophy. We'll look at some of the security issues associated with Open Id Connect in a moment. In the meantime, let's prepare the projects for launch.
