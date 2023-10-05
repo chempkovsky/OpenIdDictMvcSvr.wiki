@@ -200,6 +200,14 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 
 24. Type Email=`s3@gmail.com` and Password=`Qwerty123$` and click login.
 
+<details>
+  <summary>Click to show the picture</summary>
+
+![007CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/007CloneRepo.png)
+
+</details>
+
+
 25. On the next page click "Yes".
 
 <details>
@@ -215,6 +223,20 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 <details>
   <summary>Click to show the picture</summary>
 
-
+![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/010CloneRepo.png)
 
 </details>
+
+27. Logout
+
+#### Logint OidcMvcClient as s1@gmail.com/Qwerty123$
+Repeat steps 23 to 27 and make sure that clicking the `Make an external method call to Introspection Web Api` button returns `Unauthorized` result.
+````
+Unauthorized:Unauthorized
+````
+
+#### Logint OidcMvcClient as s2@gmail.com/Qwerty123$
+Repeat steps 23 to 27 and make sure that clicking the `Make external WebApi method call` button returns `Unauthorized` result.
+````
+Unauthorized:Unauthorized
+````
