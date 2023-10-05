@@ -20,7 +20,6 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 1. Go to [Start page](https://github.com/chempkovsky/OpenIdDictMvcSvr)
 2. Click the "Code"-button
 3. Click the "Copy"-button
-
 <details>
   <summary>Click to show the picture</summary>
 
