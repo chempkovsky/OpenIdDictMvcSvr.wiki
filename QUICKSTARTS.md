@@ -25,4 +25,27 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 
 ![001CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/472cf3af-6f57-41fa-9369-cca6621dc962)
 </details>
+
 4. Create an empty folder on your local disk
+
+    - Launch `cmd.exe`
+    - Run the following commands
+<details>
+  <summary>Click to show the commands</summary>
+
+```
+c:
+mkdir OpenIdDictMvcSvr
+```
+</details>
+
+4. Launch Visual Studio 2022
+
+    - On the Welcome-dialog click "Clone a repository"-button
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![002CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/dcb14902-d747-4ed2-b815-983ac14511d7)
+
+</details>
