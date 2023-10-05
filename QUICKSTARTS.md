@@ -197,11 +197,12 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 ![006CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/ed016204-59cb-464b-9590-6cb0dbec6a1b)
 
 </details>
-24. Type Email=`s3@gmail.com` and Password=`Qwerty123$`.
-
+24. Type Email=`s3@gmail.com` and Password=`Qwerty123$` and click login.
+25. Click "Yes".
 <details>
   <summary>Click to show the picture</summary>
 
+![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/e921a664-defe-4491-a2c5-db1855ebd6b9)
 
 
 </details>
