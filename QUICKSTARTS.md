@@ -197,5 +197,11 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 ![006CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/ed016204-59cb-464b-9590-6cb0dbec6a1b)
 
 </details>
-```
-```
+24. Type Email=`s3@gmail.com` and Password=`Qwerty123$`.
+
+<details>
+  <summary>Click to show the picture</summary>
+
+
+
+</details>
