@@ -35,13 +35,14 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 
 ```
 c:
+cd c:\
 mkdir OpenIdDictMvcSvr
 ```
 </details>
 
-4. Launch Visual Studio 2022
+5. Launch Visual Studio 2022
 
-    - On the Welcome-dialog click "Clone a repository"-button
+    - On the Welcome-dialog click "Clone a repository"-button. It will show "Clone Repository"-dialog
 
 <details>
   <summary>Click to show the picture</summary>
@@ -49,3 +50,18 @@ mkdir OpenIdDictMvcSvr
 ![002CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/dcb14902-d747-4ed2-b815-983ac14511d7)
 
 </details>
+
+    - On the "Clone Repository"-dialog 
+      - paste from the clipboard (Step 3) into "Repository location"-input box
+      - type `c:\OpenIdDictMvcSvr` into "Path"-input box
+      - Click "Clone"-button
+
+<details>
+  <summary>Click to show the picture</summary>
+
+
+
+
+
+</details>
+
