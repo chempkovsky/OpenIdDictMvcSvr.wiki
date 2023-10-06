@@ -35,4 +35,4 @@ By comparing the cloned sandbox files with the server project files, it is easy 
 We did not use the OpenIdDict client library. Instead, the `Microsoft.AspNetCore.Authentication.OpenIdConnect` library was used for Mvc client app and `Microsoft.AspNetCore.Authentication.JwtBearer` library was used for WebApi resource servers.
 
 ### User scopes for app and User groups for app
-OpenIdDict supports roles. In the 
+OpenIdDict supports roles. In [bad news about a single access token](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/001%E2%80%90QUICKSTARTS#bad-news-about-a-single-access-token-for-requesting-data-from-many-resource-servers) paragraph we showed that this is not enough. Reading `Azure AD with Openid Connect` and `Auth0` docs led us to the conclusion that introducing `user scopes` and `users groups` is not such a bad idea.
