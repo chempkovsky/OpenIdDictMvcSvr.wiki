@@ -190,7 +190,7 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 22. Please repeat the step 7 to start OidcMvcClient-application. Do not stop it.
 
 #### Login OidcMvcClient as `s3@gmail.com/Qwerty123$`
-23. Switch to the OidcMvcClient window and click login.
+23. Switch to the **OidcMvcClient browser** window and click login.
 <details>
   <summary>Click to show the picture</summary>
 
