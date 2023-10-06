@@ -361,3 +361,26 @@ Let's examine the code of the resource server controllers. One resource server c
         }
 ````
 </details>
+
+Adding to the written above, let us reference [3. Security Considerations](https://datatracker.ietf.org/doc/html/rfc8707#name-security-considerations) article of the [RFC8707](https://tools.ietf.org/html/rfc8707) document.
+
+>An audience-restricted access token that is legitimately presented to a resource cannot then be taken by that resource and presented elsewhere for illegitimate access to other resources. The resource parameter enables a client to indicate the protected resources where the requested access token will be used, which in turn enables the authorization server to apply the appropriate audience restrictions to the token.
+
+Talking about common strategy, from the OpenId Connect server's perspective, we cannot rely on the list of resources sent by the client app. The client can send the list of the audiences. The common strategy must guarantee that access token will have `aud` populated with only one item. We will return to that later.
+
+<details>
+  <summary>Click to show the code</summary>
+
+````csharp
+    .AddOpenIdConnect(OpenIdConnectDefaults.AuthenticationScheme, o =>
+    {
+     ...
+        o.Events.OnRedirectToIdentityProvider = cntxt =>
+        {
+            cntxt.ProtocolMessage.SetParameter("audience", "resource1;resource2;resource3 resource4 resource5    resourceN");
+            return Task.CompletedTask;
+        };
+     ...
+    }
+````
+</details>
