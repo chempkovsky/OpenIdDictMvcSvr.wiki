@@ -657,7 +657,8 @@ Don't be surprised, this feature is implemented according to the requirements. Y
 #### Define user rights for the application
 You can define user rights for the application directly or assigning user to the group, which defines the rights for the application.
 
-To define user rights directly, follow these steps:
+**To define user rights directly**, follow these steps:
+
 48. Repeat the step 46.
 49. On the page with a List of users, click context menu and chooses `User scopes`-menu item
 50. On the page with a List of users scopes, click `Create new`-button, or use context menu to modify, delete ot view the "user scopes".
@@ -700,3 +701,24 @@ Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcCli
 ````
 </details>
 
+**To define user rights indirectly**, follow these steps:
+
+50. Repeat the step 46.
+51. On the page with a List of users, click context menu and chooses `User groups`-menu item
+
+**Note:** You can assigne user to groups with `OpenIdDictDbMigrator`-utility as well. Json fragment for `g4@gmail.com`-user is shown below.
+User assigned to `OidcMvcClientGrp1` and `OidcMvcClientGrp2` groups.
+
+<details>
+  <summary>Click to show json</summary>
+
+````json
+    {
+      "Email": "g4@gmail.com",
+      "Password": "Qwerty123$",
+      "UserRoles": [],
+      "UserGroups": [ "OidcMvcClientGrp1", "OidcMvcClientGrp2" ],
+      "UserScopes": []
+    },
+````
+</details>
