@@ -668,7 +668,7 @@ To define user rights directly, follow these steps:
 ![018CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/018CloneRepo.png)
 </details>
 
-Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcClient`-client app. Two `audiences` are set: **OidcWebApiResource** and **OidcWebApiIntrospectionResource**. Two user defoned scopes are set: **GetCalimsScp** and **GetRedirScp**
+Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcClient`-client app. Two `audiences` are set: **OidcWebApiResource** and **OidcWebApiIntrospectionResource**. Two user defined scopes are set: **GetCalimsScp** and **GetRedirScp**
 
 <details>
   <summary>Click to show the picture</summary>
@@ -678,4 +678,25 @@ Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcCli
 
 **Do not ignory protocol level scopes: openid profile offline_access!**
 
+**Note:** You can add user scopes with `OpenIdDictDbMigrator`-utility as well. Json fragment for the same user and the same app is shown below
+
+<details>
+  <summary>Click to show json</summary>
+
+````json
+    {
+      "Email": "s3@gmail.com",
+      "Password": "Qwerty123$",
+      "UserRoles": [],
+      "UserGroups": [],
+      "UserScopes": [
+        {
+          "OidcAppName": "OidcMvcClient",
+          "OidcScopes": "openid email profile subject roles offline_access GetCalimsScp GetRedirScp",
+          "OidcAudiences": "OidcWebApiResource OidcWebApiIntrospectionResource"
+        }
+      ]
+    }
+````
+</details>
 
