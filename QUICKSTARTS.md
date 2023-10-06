@@ -24,7 +24,7 @@ Go to page [Community](https://visualstudio.microsoft.com/vs/community) and foll
 <details>
   <summary>Click to show the picture</summary>
 
-![001CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/472cf3af-6f57-41fa-9369-cca6621dc962)
+![001CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/001CloneRepo.png)
 </details>
 
 4. Create an empty folder on your local disk
@@ -48,7 +48,7 @@ mkdir OpenIdDictMvcSvr
 <details>
   <summary>Click to show the picture</summary>
 
-![002CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/dcb14902-d747-4ed2-b815-983ac14511d7)
+![002CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/002CloneRepo.png)
 
 </details>
 
@@ -60,7 +60,7 @@ mkdir OpenIdDictMvcSvr
 <details>
   <summary>Click to show the picture</summary>
 
-![003CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/0537cf54-d879-4287-a211-ff47dade82a6)
+![003CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/003CloneRepo.png)
 
 </details>
 
@@ -73,7 +73,7 @@ You will use `OpenIdDictDbMigrator`-console app to determine the path of your `T
 <details>
   <summary>Click to show the picture</summary>
 
-![005CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/16d12f9e-b8cf-4694-85fe-83dee93498a3)
+![005CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/005CloneRepo.png)
 
 </details>
 
@@ -85,7 +85,7 @@ You will use `OpenIdDictDbMigrator`-console app to determine the path of your `T
 <details>
   <summary>Click to show the picture</summary>
 
-![004CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/74e66a28-8169-402e-a70e-cf1e6102b3b2)
+![004CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/004CloneRepo.png)
 
 </details>
 
@@ -194,7 +194,7 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 <details>
   <summary>Click to show the picture</summary>
 
-![006CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/ed016204-59cb-464b-9590-6cb0dbec6a1b)
+![006CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/006CloneRepo.png)
 
 </details>
 
@@ -213,7 +213,7 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 <details>
   <summary>Click to show the picture</summary>
 
-![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/assets/65891556/e921a664-defe-4491-a2c5-db1855ebd6b9)
+![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/0083CloneRepo.png)
 
 </details>
 
@@ -223,7 +223,7 @@ Filename=C:\Users\yury.RUPBES\AppData\Local\Temp\OpenIdDictMvcTestSvr.sqlite3
 <details>
   <summary>Click to show the picture</summary>
 
-![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/010CloneRepo.png)
+![0083CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/010CloneRepo.png)
 
 </details>
 
@@ -234,6 +234,14 @@ Repeat steps 23 to 27 and make sure that clicking the `Make an external method c
 ````
 Unauthorized:Unauthorized
 ````
+Take a look at the Scope resource available to the user.
+<details>
+  <summary>Click to show the picture</summary>
+
+![0081CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/0081CloneRepo.png)
+
+</details>
+
 
 #### Login OidcMvcClient as `s2@gmail.com/Qwerty123$`
 Repeat steps 23 to 27 and make sure that clicking the `Make external WebApi method call` button returns `Unauthorized` result.
@@ -241,12 +249,21 @@ Repeat steps 23 to 27 and make sure that clicking the `Make external WebApi meth
 Unauthorized:Unauthorized
 ````
 
+Take a look at the Scope resource available to the user.
+<details>
+  <summary>Click to show the picture</summary>
+
+![0082CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/0082CloneRepo.png)
+
+</details>
+
+
 #### Access token, Id token and Refresh Token
 Login as `s2@gmail.com/Qwerty123$` and make sure that **Access token**, **Id token** and **Refresh Token** are large strings containing a period.
 
 <details>
   <summary>Click to show the picture</summary>
 
-![008CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/011CloneRepo.png)
+![0011CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/011CloneRepo.png)
 
 </details>
