@@ -277,7 +277,7 @@ They say
 ...The Authorization Server **MAY fully or partially ignore** the scope values requested by the Client based on the Authorization Server policy or the End-User's instructions. A Client may elect to only request a subset of the information available from the UserInfo Endpoint...
 
 #### Access many Resource servers with One Access token.
-We haven't examined the **Oidcmvcclient** source code yet, but it seems like it is using the same data access token from two different resource servers.
+We haven't examined the **Oidcmvcclient** source code yet, but it looks like it is using the same data access token for different resource servers.
 
 Indeed, please compare the code for both handlers.
 
