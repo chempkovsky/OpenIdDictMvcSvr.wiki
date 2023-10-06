@@ -21,3 +21,10 @@ Next choose `Identity` and click `Add`-button. In the `Add Identity` dialog box,
 5. [AuthorizationController.cs](https://github.com/openiddict/openiddict-core/blob/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server/Controllers/AuthorizationController.cs) of the [sanbox](https://github.com/openiddict/openiddict-core/tree/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server) was the source for [OpenIddictController.cs](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcLib/Controllers/OpenIddictController.cs)-file
 6. [Startup.cs](https://github.com/openiddict/openiddict-core/blob/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server/Startup.cs) was the source for the [Program.cs](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcSvr/Program.cs)
 7. [UserinfoController.cs](https://github.com/openiddict/openiddict-core/blob/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server/Controllers/UserinfoController.cs) was a source for [OidcUserinfoController.cs](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcLib/Controllers/OidcUserinfoController.cs)
+8. [OidcGroup](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcGroup.cs)-entity was added to the project
+9. [OidcGroupScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcGroupScope.cs)-entity was added to the project
+10. [OidcScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcScope.cs)-entity was added to the project
+11. [OidcUserScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcUserScope.cs)-entity was added to the project
+12. Using Scaffolded Items, Mvc controllers with Views for almost all project entities were created.
+13. The task of filling the project database with initial data  (two roles and admin user) forced us to create [OpenIdDictDbMigrator](https://github.com/chempkovsky/OpenIdDictMvcSvr/tree/master/OpenIdDictDbMigrator) utility. 
+14. To create the utility, we had to split the original project into subprojects.
