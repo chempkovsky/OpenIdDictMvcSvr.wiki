@@ -33,3 +33,6 @@ By comparing the cloned sandbox files with the server project files, it is easy 
 
 ### OpenIdDict clients app
 We did not use the OpenIdDict client library. Instead, the `Microsoft.AspNetCore.Authentication.OpenIdConnect` library was used for Mvc client app and `Microsoft.AspNetCore.Authentication.JwtBearer` library was used for WebApi resource servers.
+
+### User scopes for app and User groups for app
+OpenIdDict supports roles. In the 
