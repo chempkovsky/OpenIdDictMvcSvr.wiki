@@ -625,3 +625,12 @@ builder.Services.AddHttpContextAccessor();
 
 </details>
 
+#### Only Manager and Admin-roles can register new users
+1. Login into OpenIdDictMvcSvr as `admin@gmail.com/Qwerty123$` or `manager@gmail.com/Qwerty123$`
+2. Make sure `Register`-ref is available
+
+Don't be surprised, this feature is implemented according to the requirements. You can remove this restriction by removing `Authorize`-attribute
+
+````
+[Authorize(Roles = $"{OidcIdentityConsts.ManagerRoleName},{OidcIdentityConsts.AdminRoleName}")]
+````
