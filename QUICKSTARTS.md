@@ -639,7 +639,7 @@ Don't be surprised, this feature is implemented according to the requirements. Y
 - To add users you should use `Register`-method of of the Server or you should use `OpenIdDictDbMigrator`-utility. 
 - You can delete a user using the server UI.
 
-Again, repeat the steps from 39 til 41. But instead, choose "User"-menu item.
+46. Again, repeat the steps from 39 til 41. But instead, choose "User"-menu item.
 
 <details>
   <summary>Click to show the picture</summary>
@@ -647,7 +647,7 @@ Again, repeat the steps from 39 til 41. But instead, choose "User"-menu item.
 ![016CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/016CloneRepo.png)
 </details>
 
-On the page with a List of users, click context menu and chooses `Delete`-menu item
+47. On the page with a List of users, click context menu and chooses `Delete`-menu item
 <details>
   <summary>Click to show the picture</summary>
 
