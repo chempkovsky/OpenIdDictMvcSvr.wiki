@@ -26,7 +26,7 @@ Next choosen `Identity` and clicked `Add`-button. In the `Add Identity` dialog b
 10. [OidcScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcScope.cs)-entity was added to the project
 11. [OidcUserScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcUserScope.cs)-entity was added to the project
 12. Using Scaffolded Items, Mvc controllers with Views for almost all project entities were created.
-13. The task of filling the project database with initial data  (two roles and admin user) forced us to create [OpenIdDictDbMigrator](https://github.com/chempkovsky/OpenIdDictMvcSvr/tree/master/OpenIdDictDbMigrator) utility. 
+13. The task of filling the project database with initial data  (two roles and admin user) forced us to create [OpenIdDictDbMigrator](https://github.com/chempkovsky/OpenIdDictMvcSvr/tree/master/OpenIdDictDbMigrator) utility. (We have abandoned the use of Worker class for seeding).
 14. To create the utility, we had to split the original project into subprojects.
 
 By comparing the cloned sandbox files with the server project files, it is easy to detect all modifications of the original source.
