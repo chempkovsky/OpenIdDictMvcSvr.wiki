@@ -6,3 +6,16 @@
   - [openiddict-ui](https://github.com/thomasduft/openiddict-ui)
   - [pixel-identity](https://github.com/Nfactor26/pixel-identity)
   - [Abp starter app](https://abp.io/get-started) 
+- To localize the application, we followed the recommendations of the article: [Make an ASP.NET Core app's content localizable](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/localization/make-content-localizable?view=aspnetcore-7.0)
+
+### Creation steps
+1. Using `Asp.Net Web App` template create a new project with `Authentification type`=`Individual Account`
+2. In the Solution Explorer of the Visual Studio right click the project node and choose `Add/New Scaffolded Item`. 
+Next choose `Identity` and click `Add`-button. In the `Add Identity` dialog box, check all the boxes, define DbContext class and click `Add`-button.
+3. A separate localizer class along with `.ru.resx`-file was created for each Razor page. A separate `.ru.resx`-file was created for each InputModel class of the Razor pages.
+4. Updated `.csproj`-file to reference the latest OpenIddict packages:
+````xml
+<PackageReference Include="OpenIddict.AspNetCore" Version="4.8.0" />
+<PackageReference Include="OpenIddict.EntityFrameworkCore" Version="4.8.0" />
+````
+4. [AuthorizationController.cs](https://github.com/openiddict/openiddict-core/blob/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server/Controllers/AuthorizationController.cs) of the [sanbox](https://github.com/openiddict/openiddict-core/tree/dev/sandbox/OpenIddict.Sandbox.AspNetCore.Server) was the source for [OpenIddictController.cs](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcLib/Controllers/OpenIddictController.cs)-file
