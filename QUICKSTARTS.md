@@ -326,10 +326,10 @@ Indeed, please compare the code for both handlers.
 
 
 #### Bad news about a single access token for requesting data from many resource servers.
-1. Please start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
-2. Please login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
-3. Click `Make external WebApi Redir method call`-button
-4. Click `Make external Introspection WebApi Redir method call`-button
+28. Please start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
+29. Please login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
+30. Click `Make external WebApi Redir method call`-button
+31. Click `Make external Introspection WebApi Redir method call`-button
 
 In both cases we obtained the correct data.<br/>
 Let's examine the code of the resource server controllers. One resource server calls the method of another resource server and uses "access_token" received from the client app. 
@@ -387,7 +387,7 @@ Talking about common strategy, from the OpenId Connect server's perspective, we 
 
 
 #### RefreshTokens AccessTokens references
-Modify `appsettings.json`-file of OpenIdDictMvcSvr-project by changing `"UseReferenceTokens": {"RefreshTokens": true , "AccessTokens": true}`
+32. Modify `appsettings.json`-file of OpenIdDictMvcSvr-project by changing `"UseReferenceTokens": {"RefreshTokens": true , "AccessTokens": true}`
 
 <details>
   <summary>Click to show the code</summary>
@@ -423,9 +423,9 @@ Modify `appsettings.json`-file of OpenIdDictMvcSvr-project by changing `"UseRefe
 </details>
 
 
-1. Start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
-2. Login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
-3. Make sure that asccess toke and refresh token become very short strings.
+33. Start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
+34. Login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
+35. Make sure that asccess toke and refresh token become very short strings.
 ````
 hbBCtmWDXJHF_jzQQsaeFEPQXLGaVVDLE2P9wHUduwY
 ````
@@ -434,11 +434,11 @@ and
 umWCULemsUEP-kxG5bsbgFq8SGd6aj7ULqd15CwkPTs
 ````
 
-4. Click `Make external WebApi method call`-button
+36. Click `Make external WebApi method call`-button
 make shure that the respoce is `Unauthorized:Unauthorized`
-5. Click `Make Introspection external WebApi method call`-button
+37. Click `Make Introspection external WebApi method call`-button
 make shure that the respoce is a list of the claim
-6. Compare `authentification` settings of the resource servers. 
+38. Compare `authentification` settings of the resource servers. 
 
 
 <details>
@@ -563,15 +563,15 @@ builder.Services.AddHttpContextAccessor();
 </details>
 
 #### Setting Up the OpenId connect Server
-1. Start OpenIdDictMvcSvr
-2. Login as `admin@gmali.com/Qwerty123$`
+39. Start OpenIdDictMvcSvr
+40. Login as `admin@gmali.com/Qwerty123$`
 <details>
   <summary>Click to show the picture</summary>
 
 ![012CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/012CloneRepo.png)
 </details>
 
-2. Click `Hamburger`-button and choose 'Application'-menu item
+41. Click `Hamburger`-button and choose 'Application'-menu item
 <details>
   <summary>Click to show the picture</summary>
 
@@ -579,7 +579,7 @@ builder.Services.AddHttpContextAccessor();
 </details>
 
 
-3. For the `OidcMvcClient` choose `Edit`-menu item
+42. For the `OidcMvcClient` choose `Edit`-menu item
 
 <details>
   <summary>Click to show the picture</summary>
@@ -587,7 +587,7 @@ builder.Services.AddHttpContextAccessor();
 ![014CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/014CloneRepo.png)
 </details>
 
-5. Compare setting for the app and json-fragment of the `appsettings.json` of the `OpenIdDictDbMigrator`-project
+43. Compare setting for the app and json-fragment of the `appsettings.json` of the `OpenIdDictDbMigrator`-project
 
 <details>
   <summary>Click to show the picture</summary>
@@ -626,11 +626,30 @@ builder.Services.AddHttpContextAccessor();
 </details>
 
 #### Only Manager and Admin-roles can register new users
-1. Login into OpenIdDictMvcSvr as `admin@gmail.com/Qwerty123$` or `manager@gmail.com/Qwerty123$`
-2. Make sure `Register`-ref is available
+44. Login into OpenIdDictMvcSvr as `admin@gmail.com/Qwerty123$` or `manager@gmail.com/Qwerty123$`
+45. Make sure `Register`-ref is available
 
 Don't be surprised, this feature is implemented according to the requirements. You can remove this restriction by removing `Authorize`-attribute
 
 ````
 [Authorize(Roles = $"{OidcIdentityConsts.ManagerRoleName},{OidcIdentityConsts.AdminRoleName}")]
 ````
+
+#### How to Add and Delete Users
+- To add users you should use `Register`-method of of the Server or you should use `OpenIdDictDbMigrator`-utility. 
+- You can delete a user using the server UI.
+
+Again, repeat the steps from 39 til 41. But instead, choose "User"-menu item.
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![016CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/016CloneRepo.png)
+</details>
+
+On the page with a List of users, click context menu and chooses `Delete`-menu item
+<details>
+  <summary>Click to show the picture</summary>
+
+![017CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/017CloneRepo.png)
+</details>
