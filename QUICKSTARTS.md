@@ -578,14 +578,8 @@ builder.Services.AddHttpContextAccessor();
 ![013CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/013CloneRepo.png)
 </details>
 
-3. Click `Hamburger`-button and choose 'Application'-menu item
-<details>
-  <summary>Click to show the picture</summary>
 
-![013CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/013CloneRepo.png)
-</details>
-
-4. For the `OidcMvcClient` choose `Edit`-menu item
+3. For the `OidcMvcClient` choose `Edit`-menu item
 
 <details>
   <summary>Click to show the picture</summary>
@@ -598,7 +592,7 @@ builder.Services.AddHttpContextAccessor();
 <details>
   <summary>Click to show the picture</summary>
 
-![014CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/014CloneRepo.png)
+![015CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/015CloneRepo.png)
 
 </details>
 
