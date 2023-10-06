@@ -647,7 +647,7 @@ Don't be surprised, this feature is implemented according to the requirements. Y
 ![016CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/016CloneRepo.png)
 </details>
 
-47. On the page with a List of users, click context menu and chooses `Delete`-menu item
+47. On the page with a List of users, click context menu and choose `Delete`-menu item
 <details>
   <summary>Click to show the picture</summary>
 
@@ -660,7 +660,7 @@ You can define user rights for the application directly or assigning user to the
 **To define user rights directly**, follow these steps:
 
 48. Repeat the step 46.
-49. On the page with a List of users, click context menu and chooses `User scopes`-menu item
+49. On the page with a List of users, click context menu and choose `User scopes`-menu item
 50. On the page with a List of users scopes, click `Create new`-button, or use context menu to modify, delete ot view the "user scopes".
 
 <details>
@@ -704,7 +704,7 @@ Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcCli
 **To define user rights indirectly**, follow these steps:
 
 50. Repeat the step 46.
-51. On the page with a List of users, click context menu and chooses `User groups`-menu item
+51. On the page with a List of users, click context menu and choose `User groups`-menu item
 
 **Note:** You can assigne user to groups with `OpenIdDictDbMigrator`-utility as well. Json fragment for `g4@gmail.com`-user is shown below.
 User assigned to `OidcMvcClientGrp1` and `OidcMvcClientGrp2` groups.
@@ -722,3 +722,36 @@ User assigned to `OidcMvcClientGrp1` and `OidcMvcClientGrp2` groups.
     },
 ````
 </details>
+
+#### Define groups and group rights for the application
+52. Repeat steps 39 to 41 again. Choose `User groups`-menu item instead of `Applications`-one.
+53. On the page with a List of user groups, click `Create new`-button or use cintext menu to modify, delete or view existing one.
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![020CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/020CloneRepo.png)
+</details>
+
+54. Use context menu to define group scopes for the user group. The UI is the same as for user scopes.
+
+**Note:** You can define user group and group scopes with `OpenIdDictDbMigrator`-utility as well. Json fragment for `OidcMvcClientGrp3`-group is shown below.
+
+<details>
+  <summary>Click to show json</summary>
+
+````json
+    {
+      "OidcGroupName": "OidcMvcClientGrp3",
+      "OidcGroupDisplayName": "Disp name OidcMvcClientGrp1",
+      "OidcScopes": [
+        {
+          "OidcAppName": "OidcMvcClient",
+          "OidcScopes": "openid email profile subject roles offline_access GetCalimsScp GetRedirScp",
+          "OidcAudiences": "OidcWebApiResource OidcWebApiIntrospectionResource"
+        }
+      ]
+    }
+````
+</details>
+
