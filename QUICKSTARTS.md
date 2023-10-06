@@ -323,3 +323,41 @@ Indeed, please compare the code for both handlers.
         }
 ````
 </details>
+
+
+#### Bad news about a single access token for requesting data from many resource servers.
+1. Please start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
+2. Please login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
+3. Click `Make external WebApi Redir method call`-button
+4. Click `Make external Introspection WebApi Redir method call`-button
+
+In both cases we obtained the correct data.<br/>
+Let's examine the code of the resource server controllers. One resource server calls the method of another resource server and uses "access_token" received from the client app. 
+
+**Such a scenario is acceptable if and only if both resource server trusts to each other!!!!** Suppose, resource servers belong to different concurrent companies and the server of one one company may steals data from the server of another company using access token of the third company. Let's say the two companies that own resource servers trust the company that owns client application, but do not trust each other. Let's assume that the company that owns the client application has promised not to transfer data from the resource servers to anyone!!!
+
+<details>
+  <summary>Click to show the code</summary>
+
+````csharp
+        [HttpGet]
+        [Route("[controller]/GetRedirCalims")]
+        [Authorize(Policy = "HasGetRedirScope")]
+        public async Task<string> GetRedirCalims()
+        {
+            using var httpClient = new HttpClient();
+            httpClient.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+            var accessToken = await HttpContext.GetTokenAsync("access_token") ?? "";
+            httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
+            using HttpResponseMessage resp = await httpClient.GetAsync("https://localhost:7298/Claims/GetCalims");
+            if (resp.IsSuccessStatusCode) 
+            {
+                return resp.StatusCode + ":" + await resp.Content.ReadAsStringAsync();
+            }
+            else
+            {
+                return resp.StatusCode + ":" + resp.ReasonPhrase ?? "ReasonPhrase is empty";
+            }
+        }
+````
+</details>
