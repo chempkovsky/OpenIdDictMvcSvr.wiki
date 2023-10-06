@@ -276,3 +276,50 @@ They say
 > 2.1.  OpenID Connect Scope Values <br/>
 ...The Authorization Server **MAY fully or partially ignore** the scope values requested by the Client based on the Authorization Server policy or the End-User's instructions. A Client may elect to only request a subset of the information available from the UserInfo Endpoint...
 
+#### Access many Resource servers with One Access token.
+We haven't examined the **Oidcmvcclient** source code yet, but it seems like it is using the same data access token from two different resource servers.
+
+Indeed, please compare the code for both handlers.
+
+<details>
+  <summary>Click to show the code</summary>
+
+````csharp
+        public async Task OnPostWebApiMakecall()
+        {
+            using var httpClient = new HttpClient();
+            httpClient.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+            var accessToken = await HttpContext.GetTokenAsync("access_token") ?? "";
+            httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
+
+            using HttpResponseMessage resp = await httpClient.GetAsync("https://localhost:7298/Claims/GetCalims");
+            if (resp.IsSuccessStatusCode) 
+            {
+                ResourceCallResult = resp.StatusCode + ":" + await resp.Content.ReadAsStringAsync();
+            }
+            else
+            {
+                ResourceCallResult = resp.StatusCode + ":" + resp.ReasonPhrase ?? "ReasonPhrase is empty";
+            }
+            ResourceCallResult = ResourceCallResult.Replace("},{", "},\n{");
+        }
+
+        public async Task OnPostWebApiIntrospectionMakecall()
+        {
+            using var httpClient = new HttpClient();
+            httpClient.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+            var accessToken = await HttpContext.GetTokenAsync("access_token") ?? "";
+            httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
+            using HttpResponseMessage resp = await httpClient.GetAsync("https://localhost:7148/Claims/GetCalims");
+            if (resp.IsSuccessStatusCode) 
+            {
+                IntrospectionResourceCallResult = resp.StatusCode + ":" + await resp.Content.ReadAsStringAsync();
+            }
+            else
+            {
+                IntrospectionResourceCallResult = resp.StatusCode + ":" + resp.ReasonPhrase ?? "ReasonPhrase is empty";
+            }
+            IntrospectionResourceCallResult = IntrospectionResourceCallResult.Replace("},{", "},\n{");
+        }
+````
+</details>
