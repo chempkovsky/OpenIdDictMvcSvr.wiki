@@ -562,7 +562,7 @@ builder.Services.AddHttpContextAccessor();
 ````
 </details>
 
-#### Setting Up the OpenId connect Server
+#### Defining application settings for the OpenIdDict server
 39. Start OpenIdDictMvcSvr
 40. Login as `admin@gmali.com/Qwerty123$`
 <details>
@@ -723,7 +723,7 @@ User assigned to `OidcMvcClientGrp1` and `OidcMvcClientGrp2` groups.
 ````
 </details>
 
-#### Define groups and group rights for the application
+#### Define user groups and group rights for the application
 52. Repeat steps 39 to 41 again. Choose `User groups`-menu item instead of `Applications`-one.
 53. On the page with a List of user groups, click `Create new`-button or use cintext menu to modify, delete or view existing one.
 
