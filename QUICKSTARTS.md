@@ -384,3 +384,45 @@ Talking about common strategy, from the OpenId Connect server's perspective, we 
     }
 ````
 </details>
+
+
+#### RefreshTokens AccessTokens references
+Modify `appsettings.json`-file by changing `"UseReferenceTokens": {"RefreshTokens": true , "AccessTokens": true}`
+
+<details>
+  <summary>Click to show the code</summary>
+
+
+````json
+{
+  "UseMsSql": false,
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Filename=C:\\Users\\yury.RUPBES\\AppData\\Local\\Temp\\OpenIdDictMvcTestSvr.sqlite3",
+     ...
+  },
+  ...
+  "Oidc": {
+    "UseReferenceTokens": {
+      "RefreshTokens": true,
+      "AccessTokens": true
+    },
+    "TokenEncryption": {
+      "DisableAccessTokenEncryption": true
+    },
+    "TokenLifetime": {
+      "AccessTokenLifetimeFromMinutes": 20,
+      "IdentityTokenLifetimeFromMinutes": 20,
+      "RefreshTokenLifetimeFromMinutes": 240
+    }
+  },
+  ...
+}
+
+```` 
+</details>
+
+
+1. Start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
+2. Login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
+3. Click `Make external WebApi method call`-button
