@@ -561,3 +561,73 @@ builder.Services.AddHttpContextAccessor();
 #endregion
 ````
 </details>
+
+#### Setting Up the OpenId connect Server
+1. Start OpenIdDictMvcSvr
+2. Login as `admin@gmali.com/Qwerty123$`
+<details>
+  <summary>Click to show the picture</summary>
+
+![012CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/012CloneRepo.png)
+</details>
+
+2. Click `Hamburger`-button and choose 'Application'-menu item
+<details>
+  <summary>Click to show the picture</summary>
+
+![013CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/013CloneRepo.png)
+</details>
+
+3. Click `Hamburger`-button and choose 'Application'-menu item
+<details>
+  <summary>Click to show the picture</summary>
+
+![013CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/013CloneRepo.png)
+</details>
+
+4. For the `OidcMvcClient` choose `Edit`-menu item
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![014CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/014CloneRepo.png)
+</details>
+
+5. Compare setting for the app and json-fragment of the `appsettings.json` of the `OpenIdDictDbMigrator`-project
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![014CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/014CloneRepo.png)
+
+</details>
+
+<details>
+  <summary>Click to show json</summary>
+
+````json
+    {
+      "ClientId": "OidcMvcClient",
+      "ClientSecret": "OidcMvcClient_secrete",
+      "DisplayName": "DisplayName for OidcMvcClient",
+      "ConsentType": "explicit",
+      "ClientType": "confidential",
+      "Requirements": [ "ft:pkce" ],
+      "RedirectUris": [ "https://localhost:7170/signin-oidc" ],
+      "PostLogoutRedirectUris": [ "https://localhost:7170/signout-callback-oidc" ],
+      "Permissions": [ "ept:authorization", "ept:introspection", "ept:logout", "ept:token", "gt:authorization_code", "gt:refresh_token", "rst:code", "scp:email", "scp:profile", "scp:roles", "scp:openid", "scp:subject", "scp:offline_access", "scp:GetCalimsScp", "scp:GetRedirScp" ],
+      "DisplayNames": [
+        {
+          "Key": "ru-Ru",
+          "Value": "Имя для OidcMvcClient"
+        },
+        {
+          "Key": "en-US",
+          "Value": "DisplayName for OidcMvcClient"
+        }
+      ]
+    },
+````
+
+</details>
+
