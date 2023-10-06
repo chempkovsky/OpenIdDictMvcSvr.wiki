@@ -639,7 +639,7 @@ Don't be surprised, this feature is implemented according to the requirements. Y
 - To add users you should use `Register`-method of of the Server or you should use `OpenIdDictDbMigrator`-utility. 
 - You can delete a user using the server UI.
 
-46. Again, repeat the steps from 39 til 41. But instead, choose "User"-menu item.
+46. Repeat steps 39 to 41 again. Choose `Users`-menu item instead of `Applications`-one.
 
 <details>
   <summary>Click to show the picture</summary>
