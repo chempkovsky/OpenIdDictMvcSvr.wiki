@@ -653,3 +653,29 @@ Don't be surprised, this feature is implemented according to the requirements. Y
 
 ![017CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/017CloneRepo.png)
 </details>
+
+#### Define user rights for the application
+You can define user rights for the application directly or assigning user to the group, which defines the rights for the application.
+
+To define user rights directly, follow these steps:
+48. Repeat the step 46.
+49. On the page with a List of users, click context menu and chooses `User scopes`-menu item
+50. On the page with a List of users scopes, click `Create new`-button, or use context menu to modify, delete ot view the "user scopes".
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![018CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/018CloneRepo.png)
+</details>
+
+Take a look at the scope for the user `s3@gmail.com` defined for the `OidcMvcClient`-client app. Two `audiences` are set: **OidcWebApiResource** and **OidcWebApiIntrospectionResource**. Two user defoned scopes are set: **GetCalimsScp** and **GetRedirScp**
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![019CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/019CloneRepo.png)
+</details>
+
+**Do not ignory protocol level scopes: openid profile offline_access!**
+
+
