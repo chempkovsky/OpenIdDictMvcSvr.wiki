@@ -387,7 +387,7 @@ Talking about common strategy, from the OpenId Connect server's perspective, we 
 
 
 #### RefreshTokens AccessTokens references
-Modify `appsettings.json`-file by changing `"UseReferenceTokens": {"RefreshTokens": true , "AccessTokens": true}`
+Modify `appsettings.json`-file of OpenIdDictMvcSvr-project by changing `"UseReferenceTokens": {"RefreshTokens": true , "AccessTokens": true}`
 
 <details>
   <summary>Click to show the code</summary>
@@ -425,4 +425,139 @@ Modify `appsettings.json`-file by changing `"UseReferenceTokens": {"RefreshToken
 
 1. Start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
 2. Login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
-3. Click `Make external WebApi method call`-button
+3. Make sure that asccess toke and refresh token become very short strings.
+````
+hbBCtmWDXJHF_jzQQsaeFEPQXLGaVVDLE2P9wHUduwY
+````
+and
+````
+umWCULemsUEP-kxG5bsbgFq8SGd6aj7ULqd15CwkPTs
+````
+
+4. Click `Make external WebApi method call`-button
+make shure that the respoce is `Unauthorized:Unauthorized`
+5. Click `Make Introspection external WebApi method call`-button
+make shure that the respoce is a list of the claim
+6. Compare `authentification` settings of the resource servers. 
+
+
+<details>
+  <summary>Click to show the code</summary>
+
+For OidcWebApiResource server:
+
+````csharp
+#region authentification
+builder.Services.AddAuthentication(options => {
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultScheme = JwtBearerDefaults.AuthenticationScheme;
+}).AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, o => {
+    o.SaveToken = true;
+    o.Authority = "https://localhost:7067/";
+    o.Audience = "OidcWebApiResource";
+    o.ConfigurationManager = new ConfigurationManager<OpenIdConnectConfiguration>(
+                                    "https://localhost:7067/.well-known/openid-configuration",
+                                    new OpenIdConnectConfigurationRetriever(),
+                                    new HttpDocumentRetriever());
+
+
+    // o.MetadataAddress = "https://localhost:7067/.well-known/openid-configuration";
+
+    o.TokenValidationParameters.ValidateIssuer = true;
+    o.TokenValidationParameters.ValidateAudience = true; // <<<<<----- !!!!!!
+    o.TokenValidationParameters.ValidateLifetime = true;
+    o.TokenValidationParameters.ValidateTokenReplay = true;
+
+    // o.TokenValidationParameters.TokenDecryptionKey = new SymmetricSecurityKey(Convert.FromBase64String("HKWKHaGFRyiUfgqKdAHOefFqzs44/U26bKPOw3Lk9yY="));
+    
+    o.TokenValidationParameters.ValidAudience = "OidcWebApiResource";
+    o.TokenValidationParameters.RequireSignedTokens = true;
+//    o.TokenValidationParameters.IssuerSigningKeys = signingKeys;
+    o.TokenValidationParameters.IssuerSigningKey = null;
+    o.TokenValidationParameters.ValidateIssuerSigningKey = true;
+
+    if (o.Events == null) o.Events = new JwtBearerEvents();
+    o.Events.OnTokenValidated = cntxt =>
+    {
+        if (cntxt.Principal != null)
+        {
+            if (cntxt.Principal.Claims != null)
+            {
+                var scp = cntxt.Principal.Claims.Where(c => c.Type == "scope").FirstOrDefault();
+                if ((scp != null) && (!string.IsNullOrEmpty(scp.Value)))
+                {
+                    var scopes = scp.Value.Split(' ');
+                    if (scopes != null && (cntxt.Principal != null) && cntxt.Principal.Identity is ClaimsIdentity identity)
+                    {
+                        foreach (var scope in scopes)
+                        {
+                            identity.AddClaim(new Claim("scope", scope));
+                        }
+                    }
+                }
+            }
+        }
+
+
+        return Task.CompletedTask;
+    };
+    o.Events.OnMessageReceived = cntxt =>
+    {
+        return Task.CompletedTask;
+    };
+    o.Events.OnAuthenticationFailed = cntxt =>
+    {
+        return Task.CompletedTask;
+    };
+});
+builder.Services.AddHttpContextAccessor();
+#endregion
+
+````
+
+For OidcWebApiIntrospectionResource server:
+
+````csharp
+#region authentification
+builder.Services.AddAuthentication(options => {
+    options.DefaultScheme = JwtBearerDefaults.AuthenticationScheme;
+})
+.AddOAuth2Introspection(OAuth2IntrospectionDefaults.AuthenticationScheme, o => {
+    o.Authority = "https://localhost:7067/";
+    o.ClientId = "OidcWebApiIntrospectionResource";
+    o.ClientSecret = "OidcWebApiIntrospectionResource_secret";
+    //    o.IntrospectionEndpoint= "https://localhost:7067/connect/introspect";
+    if (o.Events == null) o.Events = new OAuth2IntrospectionEvents();
+    o.Events.OnTokenValidated = cntxt =>
+    {
+        if (cntxt.Principal != null)
+        {
+            if (cntxt.Principal.Claims != null)
+            {
+                var scp = cntxt.Principal.Claims.Where(c => c.Type == "scope").FirstOrDefault();
+                if ((scp != null) && (!string.IsNullOrEmpty(scp.Value)))
+                {
+                    var scopes = scp.Value.Split(' ');
+                    if (scopes != null && (cntxt.Principal != null) && cntxt.Principal.Identity is ClaimsIdentity identity)
+                    {
+                        foreach (var scope in scopes)
+                        {
+                            identity.AddClaim(new Claim("scope", scope));
+                        }
+                    }
+                }
+            }
+        }
+        return Task.CompletedTask;
+    };
+    o.Events.OnAuthenticationFailed = cntxt =>
+    {
+        return Task.CompletedTask;
+    };
+});
+;
+builder.Services.AddHttpContextAccessor();
+#endregion
+````
+</details>
