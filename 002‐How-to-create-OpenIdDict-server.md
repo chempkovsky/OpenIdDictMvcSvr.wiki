@@ -9,11 +9,11 @@
 - To localize the application, we followed the recommendations of the article: [Make an ASP.NET Core app's content localizable](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/localization/make-content-localizable?view=aspnetcore-7.0)
 
 ### Creation steps
-1. Using `Asp.Net Web App` template create a new project with `Authentification type`=`Individual Account`
-2. In the Solution Explorer of the Visual Studio right click the project node and choose `Add/New Scaffolded Item`. 
-Next choose `Identity` and click `Add`-button. In the `Add Identity` dialog box, check all the boxes, define DbContext class and click `Add`-button.
+1. Using `Asp.Net Web App` template we created a new project with `Authentification type`=`Individual Account`
+2. In the Solution Explorer of the Visual Studio we right-clicked the project node and selected `Add/New Scaffolded Item`. 
+Next choosen `Identity` and clicked `Add`-button. In the `Add Identity` dialog box, checked all the boxes, defined DbContext class and clicked `Add`-button.
 3. A separate localizer class along with `.ru.resx`-file was created for each Razor page. A separate `.ru.resx`-file was created for each InputModel class of the Razor pages.
-4. Updated `.csproj`-file to reference the latest OpenIddict packages:
+4. `.csproj`-file was updated to reference the latest OpenIddict packages:
 ````xml
 <PackageReference Include="OpenIddict.AspNetCore" Version="4.8.0" />
 <PackageReference Include="OpenIddict.EntityFrameworkCore" Version="4.8.0" />
@@ -28,3 +28,8 @@ Next choose `Identity` and click `Add`-button. In the `Add Identity` dialog box,
 12. Using Scaffolded Items, Mvc controllers with Views for almost all project entities were created.
 13. The task of filling the project database with initial data  (two roles and admin user) forced us to create [OpenIdDictDbMigrator](https://github.com/chempkovsky/OpenIdDictMvcSvr/tree/master/OpenIdDictDbMigrator) utility. 
 14. To create the utility, we had to split the original project into subprojects.
+
+By comparing the cloned sandbox files with the server project files, it is easy to detect all modifications of the original source.
+
+### OpenIdDict clients app
+We did not use the OpenIdDict client library. Instead, the `Microsoft.AspNetCore.Authentication.OpenIdConnect` library was used for Mvc client app and `Microsoft.AspNetCore.Authentication.JwtBearer` library was used for WebApi resource servers.
