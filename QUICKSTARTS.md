@@ -267,3 +267,12 @@ Login as `s2@gmail.com/Qwerty123$` and make sure that **Access token**, **Id tok
 ![0011CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/011CloneRepo.png)
 
 </details>
+
+#### Request and Response Scopes
+As you may have noticed, the current implementation of the **Authorization Server** may return fewer scopes and associated resources than the client requests. We need to answer whether this is correct from a standards point of view.
+
+Please take a look at the article 2.1. of the [OpenID Connect Standard 1.0 - draft 16](https://openid.net/specs/openid-connect-standard-1_0-16.html). 
+They say 
+> 2.1.  OpenID Connect Scope Values <br/>
+...The Authorization Server **MAY fully or partially ignore** the scope values requested by the Client based on the Authorization Server policy or the End-User's instructions. A Client may elect to only request a subset of the information available from the UserInfo Endpoint...
+
