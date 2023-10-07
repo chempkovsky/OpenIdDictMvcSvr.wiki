@@ -6,12 +6,16 @@
   - [openiddict-ui](https://github.com/thomasduft/openiddict-ui)
   - [pixel-identity](https://github.com/Nfactor26/pixel-identity)
   - [Abp starter app](https://abp.io/get-started) 
+- [Scaffold Identity in ASP.NET Core projects](https://learn.microsoft.com/en-US/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-7.0&tabs=visual-studio)
 - To localize the application, we followed the recommendations of the article: [Make an ASP.NET Core app's content localizable](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/localization/make-content-localizable?view=aspnetcore-7.0)
+- [Enable QR code generation for TOTP authenticator apps in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity-enable-qrcodes?view=aspnetcore-7.0)
+- [QRCode.js](https://github.com/davidshimjs/qrcodejs#qrcodejs)
+- [Basic Usages of QRCode.js](https://davidshimjs.github.io/qrcodejs/)
 
 ### Creation steps
 1. Using `Asp.Net Web App` template we created a new project with `Authentification type`=`Individual Account`
 2. In the Solution Explorer of the Visual Studio we right-clicked the project node and selected `Add/New Scaffolded Item`. 
-Next choosen `Identity` and clicked `Add`-button. In the `Add Identity` dialog box, checked all the boxes, defined DbContext class and clicked `Add`-button.
+Next choosen `Identity` and clicked `Add`-button. In the `Add Identity` dialog box, checked all the boxes, defined DbContext class and clicked `Add`-button. 
 3. A separate localizer class along with `.ru.resx`-file was created for each Razor page. A separate `.ru.resx`-file was created for each InputModel class of the Razor pages.
 4. `.csproj`-file was updated to reference the latest OpenIddict packages:
 ````xml
@@ -25,7 +29,7 @@ Next choosen `Identity` and clicked `Add`-button. In the `Add Identity` dialog b
 9. [OidcGroupScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcGroupScope.cs)-entity was added to the project
 10. [OidcScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcScope.cs)-entity was added to the project
 11. [OidcUserScope](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/OpenIdDictMvcContext/Data/OidcUserScope.cs)-entity was added to the project
-12. Using Scaffolded Items, Mvc controllers with Views for almost all project entities were created.
+12. Using [Create controller and views](https://learn.microsoft.com/en-us/aspnet/mvc/overview/getting-started/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application#create-controller-and-views), Mvc controllers and Views for almost all project entities were created.
 13. The task of filling the project database with initial data  (two roles and admin user) forced us to create [OpenIdDictDbMigrator](https://github.com/chempkovsky/OpenIdDictMvcSvr/tree/master/OpenIdDictDbMigrator) utility. (We have abandoned the use of Worker class for seeding).
 14. To create the utility, we had to split the original project into subprojects.
 
