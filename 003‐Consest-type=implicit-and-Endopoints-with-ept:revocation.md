@@ -1,4 +1,4 @@
-Steps
+### Steps
 1. Start OpenIdDict server
 2. Login as `admin@gmail.com/Qwerty123$`
 3. Click `Hamburger`-button ad select `Application`
