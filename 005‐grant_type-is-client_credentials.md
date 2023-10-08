@@ -72,7 +72,7 @@ OK:[{"value":"true","type":"active"},{"value":"https://localhost:7067/","type":"
 
 </details>
 
-4. Returning to the discussion, please take a look at two "audience"-params
+4. Returning to the ["bad-news" discussion](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/001%E2%80%90QUICKSTARTS#bad-news-about-a-single-access-token-for-requesting-data-from-many-resource-servers), please take a look at two "audience"-params
 
 ````csharp
                 new KeyValuePair<string, string>("audience", "OidcWebApiIntrospectionResource"),
