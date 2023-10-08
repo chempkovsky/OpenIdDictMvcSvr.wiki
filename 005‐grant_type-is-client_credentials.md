@@ -16,6 +16,8 @@
                 new KeyValuePair<string, string>("client_secret", "OidcWebApiResourceGetToken_Secret"),
                 new KeyValuePair<string, string>("grant_type", "client_credentials"),
                 new KeyValuePair<string, string>("scope", "openid GetCalimsScp"),
+                new KeyValuePair<string, string>("audience", "OidcWebApiIntrospectionResource"),
+                new KeyValuePair<string, string>("audience", "OidcWebApiResource"),
             };
             using HttpResponseMessage resp = await httpClient.PostAsync("https://localhost:7067/connect/token", new FormUrlEncodedContent(requestData));
             if (resp.IsSuccessStatusCode)
@@ -67,5 +69,19 @@ The responce should be as follows
 ````text
 OK:[{"value":"true","type":"active"},{"value":"https://localhost:7067/","type":"iss"},{"value":"OidcWebApiResourceGetToken","type":"username"},{"value":"OidcWebApiResourceGetToken","type":"sub"},{"value":"dda3549c-a3fc-4d3a-8dac-6799d903ca71","type":"jti"},{"value":"Bearer","type":"token_type"},{"value":"access_token","type":"token_usage"},{"value":"OidcWebApiResourceGetToken","type":"client_id"},{"value":"1696776021","type":"iat"},{"value":"1696776021","type":"nbf"},{"value":"1696777821","type":"exp"},{"value":"OidcWebApiResource","type":"aud"},{"value":"OidcWebApiIntrospectionResource","type":"aud"},{"value":"OidcWebApiResourceGetToken","type":"name"},{"value":"openid","type":"scope"},{"value":"GetCalimsScp","type":"scope"},{"value":"openid","type":"scope"}]
 ````
+
+</details>
+
+4. Returning to the discussion, please take a look at two "audience"-params
+
+````csharp
+                new KeyValuePair<string, string>("audience", "OidcWebApiIntrospectionResource"),
+                new KeyValuePair<string, string>("audience", "OidcWebApiResource"),
+````
+
+<details>
+  <summary>Click to show the picture</summary>
+
+![002GrantType](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/002GrantType.png)
 
 </details>
