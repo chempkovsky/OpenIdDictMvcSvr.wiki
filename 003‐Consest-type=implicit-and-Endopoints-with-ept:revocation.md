@@ -20,3 +20,4 @@ Steps
 
 </details>
 
+6. Repeat the steps [Login OidcMvcClient as s3@gmail.com/Qwerty123$](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/001%E2%80%90QUICKSTARTS#login-oidcmvcclient-as-s3gmailcomqwerty123)
