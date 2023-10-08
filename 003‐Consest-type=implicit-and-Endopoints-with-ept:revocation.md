@@ -71,14 +71,18 @@ OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was succ
 }.
 ````
 </details>
+
 14. Repeat the steps 1 to 4 of the current article.
 15. Add `Revocation` to the list of the permission (Ctrl+MouseClick)
 16. Click `Save`-button
 17. After login refresh `Home`-page of the of the `OidcMvcClient`-app
 18. Go to the `output`-window of the Visual studio and make sure it prints the message like bellow
 
+<details>
+  <summary>Click to show the text</summary>
 
 `````text
 OpenIddict.Core.OpenIddictTokenManager: Information: The token '902568cb-9f46-4b2f-8e6a-d7880a0100b1' was successfully revoked.
 OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was successfully returned as a JSON document: {}.
 `````
+</details>
