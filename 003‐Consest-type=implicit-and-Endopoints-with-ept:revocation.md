@@ -86,3 +86,6 @@ OpenIddict.Core.OpenIddictTokenManager: Information: The token '902568cb-9f46-4b
 OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was successfully returned as a JSON document: {}.
 `````
 </details>
+
+19. Open the file Index.cshtml of the OidcMvcClient-project
+20. Remove the line of code `await HttpContext.RevokeRefreshTokenAsync();` right after `if (IsAuthenticated) {` operator at the begining of the file
