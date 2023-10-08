@@ -1,5 +1,8 @@
 ### Steps
-1. Go to the  `GetTokenAsync()`-method of the `ClaimsController.cs`-file of the `OidcWebApiResource`-project. This is a demo of using `client_credentials` grant type.
+1. Go to the  `GetTokenAsync()`-method of the `ClaimsController.cs`-file of the `OidcWebApiResource`-project. This is a demo of using `client_credentials` grant type. `GetTokenAsync()`-method receives access token first. And than, it call the method of the remote WebApi-service.
+
+<details>
+  <summary>Click to show the code</summary>
 
 ````csharp
         [HttpGet]
@@ -39,4 +42,11 @@
             return resp.StatusCode + ":" + resp.ReasonPhrase ?? "ReasonPhrase is empty"; ;
         }
 ````
+</details>
 
+2. On the OpenIdDic server we should register new application. Please look at the application settings
+
+<details>
+  <summary>Click to show the picture</summary>
+
+</details>
