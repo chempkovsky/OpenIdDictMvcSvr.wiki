@@ -11,9 +11,9 @@
 
 4. Start `OidcMvcClient`-app and make sure you can login as `s3@gmail.com/Qwerty123$`
 5. Repeat the steps 1 to 4 of the [003‐Consest type=implicit and Endopoints with ept:revocation](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/003%E2%80%90Consest-type=implicit-and-Endopoints-with-ept:revocation)-article
-6. Set `Concent Type=Explicit` and make sure you login with confirmation page
+6. Set `Concent Type=Explicit` and make sure you login into OidcMvcClient-app with confirmation page
 5. Repeat the steps 1 to 4 of the [003‐Consest type=implicit and Endopoints with ept:revocation](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/003%E2%80%90Consest-type=implicit-and-Endopoints-with-ept:revocation)-article
-8. Set `Concent Type=Implicit` and make sure you login without confirmation page
+8. Set `Concent Type=Implicit` and make sure you login into OidcMvcClient-app without confirmation page
 
 **Note:** We **did remove** `o.ClientSecret = "OidcMvcClient_secrete";` line of code in the `Program.cs` file of the `OidcMvcClient`-project. Please do the same.
 <details>
