@@ -326,6 +326,8 @@ Indeed, please compare the code for both handlers.
 
 
 #### Bad news about a single access token for requesting data from many resource servers.
+Please read [16.8.  Access Token Redirect](https://openid.net/specs/openid-connect-core-1_0.html) paragraph first.
+
 28. Please start OpenIdDictMvcSvr, OidcWebApiResource, OidcWebApiIntrospectionResource, OidcMvcClient as described above
 29. Please login into OpenIdDictMvcSvr as `s3@gmail.com/Qwerty123$` as described above
 30. Click `Make external WebApi Redir method call`-button
