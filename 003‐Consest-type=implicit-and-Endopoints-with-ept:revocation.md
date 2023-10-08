@@ -63,14 +63,22 @@ Steps
   <summary>Click to show Exception text</summary>
 
 ````text
-OpenIddict.Server.OpenIddictServerDispatcher: Information: The token request was rejected because the application 'OidcMvcClient' was not allowed to use the specified grant type: client_credentials.
+OpenIddict.Server.OpenIddictServerDispatcher: Information: The revocation request was rejected because the application 'OidcMvcClient' was not allowed to use the revocation endpoint.
 OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was successfully returned as a JSON document: {
   "error": "unauthorized_client",
-  "error_description": "This client application is not allowed to use the specified grant type.",
-  "error_uri": "https://documentation.openiddict.com/errors/ID2064"
-}
+  "error_description": "This client application is not allowed to use the revocation endpoint.",
+  "error_uri": "https://documentation.openiddict.com/errors/ID2078"
+}.
 ````
 </details>
 14. Repeat the steps 1 to 4 of the current article.
 15. Add `Revocation` to the list of the permission (Ctrl+MouseClick)
 16. Click `Save`-button
+17. After login refresh `Home`-page of the of the `OidcMvcClient`-app
+18. Go to the `output`-window of the Visual studio and make sure it prints the message like bellow
+
+
+`````text
+OpenIddict.Core.OpenIddictTokenManager: Information: The token '902568cb-9f46-4b2f-8e6a-d7880a0100b1' was successfully revoked.
+OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was successfully returned as a JSON document: {}.
+`````
