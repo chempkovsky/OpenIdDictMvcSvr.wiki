@@ -49,7 +49,7 @@ Steps
 </details>
 
 10. Start OpenIdDict server
-11. Repeat the steps 23 to 25 of the paragrash [Login OidcMvcClient as s3@gmail.com/Qwerty123$]
+11. Repeat the steps 23 to 25 of the paragrash [Login OidcMvcClient as s3@gmail.com/Qwerty123$](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/001%E2%80%90QUICKSTARTS#login-oidcmvcclient-as-s2gmailcomqwerty123)
 12. After login refresh `Home`-page of the of the `OidcMvcClient`-app
 13. Go to the `output`-window of the Visual studio and make sure it prints 'Exception' message 
 <details>
