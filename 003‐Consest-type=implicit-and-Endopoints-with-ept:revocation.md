@@ -29,3 +29,48 @@ Steps
 ![0082CloneRepo](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/0082CloneRepo.png)
 
 </details>
+
+8. Open the file `Index.cshtml` of the `OidcMvcClient`-project
+9. Add the line of code `await HttpContext.RevokeRefreshTokenAsync();` right after `if (IsAuthenticated) {` operator at the begining of the file
+
+<details>
+  <summary>Click to show the code</summary>
+
+````csharp
+    if (User.Identity != null)
+    {
+        IsAuthenticated = User.Identity.IsAuthenticated;
+    }
+    if (IsAuthenticated)
+    {
+        await HttpContext.RevokeRefreshTokenAsync(); // <<<---- add this line
+        ...
+````
+</details>
+
+10. Start OpenIdDict server
+11. Repeat the steps 23 to 25 of the paragrash [Login OidcMvcClient as s3@gmail.com/Qwerty123$]
+12. After login refresh `Home`-page of the of the `OidcMvcClient`-app
+13. Go to the `output`-window of the Visual studio and make sure it prints 'Exception' message 
+<details>
+  <summary>Click to show the picture</summary>
+
+![003ConcentType](https://github.com/chempkovsky/OpenIdDictMvcSvr/blob/master/img/003ConcentType.png)
+
+</details>
+
+<details>
+  <summary>Click to show Exception text</summary>
+
+````text
+OpenIddict.Server.OpenIddictServerDispatcher: Information: The token request was rejected because the application 'OidcMvcClient' was not allowed to use the specified grant type: client_credentials.
+OpenIddict.Server.OpenIddictServerDispatcher: Information: The response was successfully returned as a JSON document: {
+  "error": "unauthorized_client",
+  "error_description": "This client application is not allowed to use the specified grant type.",
+  "error_uri": "https://documentation.openiddict.com/errors/ID2064"
+}
+````
+</details>
+14. Repeat the steps 1 to 4 of the current article.
+15. Add `Revocation` to the list of the permission (Ctrl+MouseClick)
+16. Click `Save`-button
