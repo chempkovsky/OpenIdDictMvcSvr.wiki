@@ -15,7 +15,7 @@
 5. Repeat the steps 1 to 4 of the [003‐Consest type=implicit and Endopoints with ept:revocation](https://github.com/chempkovsky/OpenIdDictMvcSvr/wiki/003%E2%80%90Consest-type=implicit-and-Endopoints-with-ept:revocation)-article
 8. Set `Concent Type=Implicit` and make sure you login without confirmation page
 
-**Note:** We do not remove `o.ClientSecret = "OidcMvcClient_secrete";` line of code in the `Program.cs` file of the `OidcMvcClient`-project.
+**Note:** We **did remove** `o.ClientSecret = "OidcMvcClient_secrete";` line of code in the `Program.cs` file of the `OidcMvcClient`-project. Please do the same.
 <details>
   <summary>Click to show the code</summary>
 
@@ -23,6 +23,6 @@
     .AddOpenIdConnect(OpenIdConnectDefaults.AuthenticationScheme, o =>
     {
         o.ClientId = "OidcMvcClient";
-        o.ClientSecret = "OidcMvcClient_secrete";
+        // o.ClientSecret = "OidcMvcClient_secrete";
 ````
 </details>
