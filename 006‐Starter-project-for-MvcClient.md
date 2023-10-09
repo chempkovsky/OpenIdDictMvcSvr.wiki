@@ -32,3 +32,60 @@
 ...
 #endregion
 ````
+
+5. Modify user `s3@gmail.com`
+
+````json
+"Users": [
+...
+    {
+      "Email": "s3@gmail.com",
+      "Password": "Qwerty123$",
+      "UserRoles": [],
+      "UserGroups": [],
+      "UserScopes": [
+        {
+          "OidcAppName": "OidcMvcClient",
+          "OidcScopes": "openid email profile subject roles offline_access GetCalimsScp GetRedirScp",
+          "OidcAudiences": "OidcWebApiResource OidcWebApiIntrospectionResource"
+        },
+        {
+          "OidcAppName": "OidcStarterMvcClient",
+          "OidcScopes": "openid email profile subject roles offline_access GetCalimsScp GetRedirScp",
+          "OidcAudiences": "OidcWebApiResource OidcWebApiIntrospectionResource"
+        }
+      ]
+    }
+...
+]
+````
+
+6. Add `OidcStarterMvcClient`-app to the server
+
+````json
+"Applications": [
+...
+    {
+      "ClientId": "OidcStarterMvcClient",
+      "ClientSecret": "OidcStarterMvcClient_secrete",
+      "DisplayName": "DisplayName for OidcStarterMvcClient",
+      "ConsentType": "explicit",
+      "ClientType": "confidential",
+      "Requirements": [ "ft:pkce" ],
+      "RedirectUris": [ "https://localhost:7060/signin-oidc" ],
+      "PostLogoutRedirectUris": [ "https://localhost:7060/signout-callback-oidc" ],
+      "Permissions": [ "ept:authorization", "ept:introspection", "ept:logout", "ept:token", "gt:authorization_code", "gt:refresh_token", "rst:code", "scp:email", "scp:profile", "scp:roles", "scp:openid", "scp:subject", "scp:offline_access", "scp:GetCalimsScp", "scp:GetRedirScp" ],
+      "DisplayNames": [
+        {
+          "Key": "ru-Ru",
+          "Value": "Имя для OidcStarterMvcClient"
+        },
+        {
+          "Key": "en-US",
+          "Value": "DisplayName for OidcStarterMvcClient"
+        }
+      ]
+    }
+...
+]
+````
